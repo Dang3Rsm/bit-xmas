@@ -1,0 +1,91 @@
+=== Step 1: Handling Data Decompression ===
+Binance CSV already decompressed.
+Coinbase CSV already decompressed.
+=== Step 2: Verifying Build Executable ===
+Executable found.
+=== Step 3: Launching bit-xmas Arbitrage Engine ===
+Streaming ticks from data/binance-futures_trades_2024-01-01_BTCUSDT.csv and data/coinbase_trades_2024-01-01_BTC-USD.csv...
+--------------------------------------------------------
+[2026-06-24 19:37:43.630] [INFO] [MAIN] Target datasets found. Starting simulation...
+[2026-06-24 19:37:43.630] [INFO] [SIMULATOR] Starting the tracking engine.
+[Tick 0] Sync Streak: 0 | Correlation: 0.96875 | Asymmetry: 1
+[2026-06-24 19:37:43.630] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.631] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.632] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.636] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.637] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[Tick 50000] Sync Streak: 0 | Correlation: -0.78125 | Asymmetry: -57
+[Tick 100000] Sync Streak: 1 | Correlation: 0.34375 | Asymmetry: 11
+[2026-06-24 19:37:43.648] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.649] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.650] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[Tick 150000] Sync Streak: 0 | Correlation: 0.03125 | Asymmetry: 21
+[2026-06-24 19:37:43.656] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.656] [CRIT] [ARBITRAGE_CORE] Cross-exchange lag detected.
+[2026-06-24 19:37:43.658] [WARN] [FEED_HANDLER] Exchange B feed channel hit EOF.
+[Tick 200000] Sync Streak: 0 | Correlation: 0.75 | Asymmetry: 8
+[Tick 250000] Sync Streak: 49 | Correlation: 0.96875 | Asymmetry: 1
+[Tick 300000] Sync Streak: 0 | Correlation: -0.59375 | Asymmetry: 51
+[Tick 350000] Sync Streak: 0 | Correlation: -0.96875 | Asymmetry: 63
+[Tick 400000] Sync Streak: 0 | Correlation: -0.59375 | Asymmetry: 51
+[Tick 450000] Sync Streak: 0 | Correlation: -0.90625 | Asymmetry: 61
+[Tick 500000] Sync Streak: 13 | Correlation: 0.96875 | Asymmetry: 1
+[Tick 550000] Sync Streak: 64 | Correlation: 1 | Asymmetry: 0
+[Tick 600000] Sync Streak: 1 | Correlation: -0.84375 | Asymmetry: 59
+[Tick 650000] Sync Streak: 0 | Correlation: -0.4375 | Asymmetry: 46
+[Tick 700000] Sync Streak: 0 | Correlation: 0.0625 | Asymmetry: 30
+[Tick 750000] Sync Streak: 3 | Correlation: -0.5 | Asymmetry: 48
+[Tick 800000] Sync Streak: 6 | Correlation: 0.8125 | Asymmetry: 6
+[Tick 850000] Sync Streak: 64 | Correlation: 1 | Asymmetry: 0
+[Tick 900000] Sync Streak: 64 | Correlation: 1 | Asymmetry: 0
+[Tick 950000] Sync Streak: 0 | Correlation: -0.75 | Asymmetry: 56
+[Tick 1000000] Sync Streak: 0 | Correlation: -0.59375 | Asymmetry: 51
+[Tick 1050000] Sync Streak: 0 | Correlation: -0.75 | Asymmetry: 56
+[Tick 1100000] Sync Streak: 0 | Correlation: -0.40625 | Asymmetry: 45
+[Tick 1150000] Sync Streak: 12 | Correlation: -0.625 | Asymmetry: 52
+[Tick 1200000] Sync Streak: 0 | Correlation: -0.96875 | Asymmetry: 63
+[Tick 1250000] Sync Streak: 10 | Correlation: 0.34375 | Asymmetry: 21
+[Tick 1300000] Sync Streak: 0 | Correlation: 0.3125 | Asymmetry: 22
+[Tick 1350000] Sync Streak: 0 | Correlation: -0.90625 | Asymmetry: 61
+[Tick 1400000] Sync Streak: 0 | Correlation: -1 | Asymmetry: 64
+[Tick 1450000] Sync Streak: 0 | Correlation: -0.71875 | Asymmetry: 55
+[Tick 1500000] Sync Streak: 0 | Correlation: -0.96875 | Asymmetry: 63
+[Tick 1550000] Sync Streak: 0 | Correlation: -0.21875 | Asymmetry: 39
+[Tick 1600000] Sync Streak: 0 | Correlation: 0.4375 | Asymmetry: 18
+[Tick 1650000] Sync Streak: 3 | Correlation: -0.0625 | Asymmetry: 34
+[Tick 1700000] Sync Streak: 0 | Correlation: -0.9375 | Asymmetry: 62
+[Tick 1750000] Sync Streak: 18 | Correlation: 0.59375 | Asymmetry: 13
+[Tick 1800000] Sync Streak: 16 | Correlation: 0.15625 | Asymmetry: 27
+[Tick 1850000] Sync Streak: 3 | Correlation: 0.6875 | Asymmetry: 10
+[Tick 1900000] Sync Streak: 31 | Correlation: 0.8125 | Asymmetry: 6
+[Tick 1950000] Sync Streak: 0 | Correlation: -1 | Asymmetry: 64
+[Tick 2000000] Sync Streak: 0 | Correlation: -1 | Asymmetry: 64
+[Tick 2050000] Sync Streak: 0 | Correlation: -1 | Asymmetry: 64
+[Tick 2100000] Sync Streak: 0 | Correlation: -0.59375 | Asymmetry: 51
+[Tick 2150000] Sync Streak: 9 | Correlation: 0.75 | Asymmetry: 8
+[2026-06-24 19:37:43.808] [WARN] [FEED_HANDLER] Exchange A feed channel hit EOF.
+[2026-06-24 19:37:43.808] [INFO] [SIMULATOR] Tracking finished successfully.
+==============================================================
+  BITBOARD ENGINE: FINAL DATA SNAPSHOT
+==============================================================
+  Lines read (Exchange A)                        2197332  lines
+  Lines read (Exchange B)                         185059  lines
+  Parse errors / skipped lines                         0
+  Total matching ticks processed                 2197331  ticks
+--------------------------------------------------------------
+  Elapsed tracking execution time                 178032  µs
+  System Throughput capacity                    12342348  ticks/sec
+==============================================================
+  BITBOARD ENGINE: REPLAY END STATE
+==============================================================
+  Sync streak (Recent ticks)                           2  ticks
+  Directional correlation metric                 0.71875  [-1..+1]
+  Momentum asymmetry delta                             9  buy-bits
+--------------------------------------------------------------
+==============================================================
+  BITBOARD ENGINE MICROBENCHMARK  (No I/O or Parsing Overhead)
+==============================================================
+  Ticks processed                               10000000
+  Total time                                   178501118  ns
+  Avg analytics cost                             17.8501  ns/tick
+--------------------------------------------------------------
