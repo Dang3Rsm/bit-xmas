@@ -1,4 +1,4 @@
-# Bitboard-Accelerated Cross-Exchange Arbitrage Engine
+# Bitboard-Accelerated Cross-Exchange Arbitrage Simulation Engine
 
 `bit-xmas` is a C++20, zero-runtime-allocation simulation engine that replays dual market data feeds and extracts real-time arbitrage signals using CPU bitwise primitives (`POPCNT`, `TZCNT`) in **O(1) time and 16 bytes of state**.
 
